@@ -88,7 +88,9 @@
       "num_components": 1,
       "is_hidden": false,
       "help": "0 关闭，1 打开。折叠为 1 时可单独开合盒盖，保持盒身锁定。",
-      "conditionals": {},
+      "conditionals": {
+        "parmCondType.DisableWhen": "{ fold != 1 }"
+      },
       "defaultValue": [
         1.0
       ],
@@ -250,12 +252,14 @@
     },
     {
       "name": "across",
-      "label": "转向 90°",
+      "label": "瓦楞方向旋转 90°",
       "type": "Toggle",
       "num_components": 1,
       "is_hidden": false,
       "help": "",
-      "conditionals": {},
+      "conditionals": {
+        "parmCondType.DisableWhen": "{ detail_mode == 0 }"
+      },
       "defaultValue": false,
       "namingScheme": "parmNamingScheme.Base1",
       "look": "parmLook.Regular"

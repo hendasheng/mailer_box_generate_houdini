@@ -4,9 +4,9 @@ SOP generator for a folding corrugated mailer. Type mailer_box_generate::0.1, de
 
 == Controls ==
 
-Size is X width, Y height, Z depth in millimetres at the fold lines. The front faces +Z. Board controls material gauge. Fold assembles the blank. Set Fold to 1 to use Open independently. Open 0 closes the box and 1 opens it. The main angle is measured back from vertical. The apron angle is relative to the main lid.
+Size is X width, Y height, Z depth in millimetres at the fold lines. The front faces +Z. Board controls material gauge. Fold assembles the blank. Open is enabled only when Fold equals 1. Open 0 closes the box and 1 opens it. The main angle is measured back from vertical. The apron angle is relative to the main lid.
 
-Detail adds local corrugated strips along exposed cut edges. Depth tapers at scores and short edges. Pitch, liner and medium are in mm. Increase samples for close-ups. Rotate flutes changes the wave axis. Use the light mode for layout.
+Detail adds local corrugated strips along exposed cut edges. Depth tapers at scores and short edges. Pitch, liner and medium are in mm. Increase samples for close-ups. Rotate flutes by 90 degrees is enabled only when Detail is on. Disabled controls retain their values. Use the light mode for layout.
 
 == Outputs ==
 
