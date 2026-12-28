@@ -1,4 +1,4 @@
-= Mailer Box Generate =
+= Mailer Box Generate v0.1 =
 
 SOP generator for a folding corrugated mailer. Type mailer_box_generate::0.1, definition 0.1.0. Houdini Indie.
 
@@ -11,9 +11,8 @@ Detail adds local corrugated strips along exposed cut edges. Depth tapers at sco
 == Outputs ==
 
 0. Mailer, matched to the closed pose with printable surfaces and vertex normals.
-1. Geometry prepared for USD. Connect your own USD exporter.
-2. Flat print layout before Match Size. UV tiles 1001 outside, 1002 inside and 1003 cut edges.
-3. Intersection points for the current pose. Inspect other poses separately.
+1. Flat print layout before Match Size. UV tiles 1001 outside, 1002 inside and 1003 cut edges.
+2. Intersection points for the current pose. Inspect other poses separately.
 
 == Limits ==
 

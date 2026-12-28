@@ -1,63 +1,63 @@
 {
-  "inside": "/obj/MAILER_BOX/MAILER_BOX_GENERATE",
+  "inside": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1",
   "non_default_only": true,
-  "nodes_scanned": 33,
-  "matched": 524,
+  "nodes_scanned": 30,
+  "matched": 519,
   "rows": [
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/APPLY_CLOSED_OFFSET",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/APPLY_CLOSED_OFFSET",
       "parm": "tx",
       "value": 0.0,
       "raw_value": "point(\"../matchsize1\",0,\"P\",0)-point(\"../CLOSED_REFERENCE\",0,\"P\",0)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/APPLY_CLOSED_OFFSET",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/APPLY_CLOSED_OFFSET",
       "parm": "ty",
       "value": 0.0012999816099181771,
       "raw_value": "point(\"../matchsize1\",0,\"P\",1)-point(\"../CLOSED_REFERENCE\",0,\"P\",1)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/APPLY_CLOSED_OFFSET",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/APPLY_CLOSED_OFFSET",
       "parm": "tz",
       "value": 0.09914000611752272,
       "raw_value": "point(\"../matchsize1\",0,\"P\",2)-point(\"../CLOSED_REFERENCE\",0,\"P\",2)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/APPLY_CLOSED_OFFSET",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/APPLY_CLOSED_OFFSET",
       "parm": "attribs",
       "value": "P",
       "raw_value": "P"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/CHECK_MAILER",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/CHECK_MAILER",
       "parm": "useproxtol",
       "value": 0,
       "raw_value": "off"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/CHECK_MAILER",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/CHECK_MAILER",
       "parm": "useprimnumattrib",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/CLASS_NORMALS",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/CLASS_NORMALS",
       "parm": "class",
       "value": 3,
       "raw_value": "vertex"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/CLASS_NORMALS",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/CLASS_NORMALS",
       "parm": "snippet",
       "value": "See vex/CLASS_NORMALS.vfl",
       "raw_value": "See vex/CLASS_NORMALS.vfl",
       "source": "vex/CLASS_NORMALS.vfl"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/CLOSED_REFERENCE",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/CLOSED_REFERENCE",
       "parm": "snippet",
       "value": "See vex/CLOSED_REFERENCE.vfl",
       "raw_value": "hou.pwd().node(\"../VEX_hinges\").parm(\"snippet\").eval().replace('chf(\"../FOLD_CTRL/lid_open\")', '0.0').replace('chf(\"../FOLD_CTRL/fold\")', '1.0')",
@@ -65,3406 +65,3376 @@
       "source": "vex/CLOSED_REFERENCE.vfl"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/CUT_RIBBONS_REST",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/CUT_RIBBONS_REST",
       "parm": "python",
       "value": "See python/CUT_RIBBONS_REST.py",
       "raw_value": "See python/CUT_RIBBONS_REST.py",
       "source": "python/CUT_RIBBONS_REST.py"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "size_x",
       "value": 300.0,
       "raw_value": "ch(\"../size_x\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "size_y",
       "value": 80.0,
       "raw_value": "ch(\"../size_y\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "size_z",
       "value": 200.0,
       "raw_value": "ch(\"../size_z\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "board_mm",
       "value": 1.5,
       "raw_value": "ch(\"../board_mm\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "fold",
       "value": 1.0,
       "raw_value": "ch(\"../fold\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "lid_open",
       "value": 1.0,
       "raw_value": "ch(\"../lid_open\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "lid_angle",
       "value": 45.0,
       "raw_value": "ch(\"../lid_angle\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "apron_angle",
       "value": -20.0,
       "raw_value": "ch(\"../apron_angle\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "detail_mode",
       "value": 0,
       "raw_value": "ch(\"../detail_mode\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "depth",
       "value": 3.5,
       "raw_value": "ch(\"../depth\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "pitch",
       "value": 3.2,
       "raw_value": "ch(\"../pitch\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "liner",
       "value": 0.18,
       "raw_value": "ch(\"../liner\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "medium",
       "value": 0.12,
       "raw_value": "ch(\"../medium\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "density",
       "value": 12,
       "raw_value": "ch(\"../density\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/FOLD_CTRL",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/FOLD_CTRL",
       "parm": "across",
       "value": 0,
       "raw_value": "ch(\"../across\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/PRINT_UV",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/PRINT_UV",
       "parm": "class",
       "value": 0,
       "raw_value": "detail"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/PRINT_UV",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/PRINT_UV",
       "parm": "snippet",
       "value": "See vex/PRINT_UV.vfl",
       "raw_value": "See vex/PRINT_UV.vfl",
       "source": "vex/PRINT_UV.vfl"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/SIZE_FLAT_BLANK",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/SIZE_FLAT_BLANK",
       "parm": "snippet",
       "value": "See vex/SIZE_FLAT_BLANK.vfl",
       "raw_value": "See vex/SIZE_FLAT_BLANK.vfl",
       "source": "vex/SIZE_FLAT_BLANK.vfl"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/STATIC_SCORE_MESH",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/STATIC_SCORE_MESH",
       "parm": "python",
       "value": "See python/STATIC_SCORE_MESH.py",
       "raw_value": "See python/STATIC_SCORE_MESH.py",
       "source": "python/STATIC_SCORE_MESH.py"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/VEX_hinges",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/VEX_hinges",
       "parm": "snippet",
       "value": "See vex/VEX_hinges.vfl",
       "raw_value": "See vex/VEX_hinges.vfl",
       "source": "vex/VEX_hinges.vfl"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/attribcreate1",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/attribcreate1",
       "parm": "name1",
       "value": "path",
       "raw_value": "path"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/attribcreate1",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/attribcreate1",
       "parm": "class1",
       "value": 1,
       "raw_value": "primitive"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/attribcreate1",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/attribcreate1",
       "parm": "type1",
       "value": 3,
       "raw_value": "index"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/attribcreate1",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/attribcreate1",
       "parm": "string1",
       "value": "path_inside",
       "raw_value": "path_inside"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/attribcreate2",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/attribcreate2",
       "parm": "name1",
       "value": "path",
       "raw_value": "path"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/attribcreate2",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/attribcreate2",
       "parm": "class1",
       "value": 1,
       "raw_value": "primitive"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/attribcreate2",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/attribcreate2",
       "parm": "type1",
       "value": 3,
       "raw_value": "index"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/attribcreate2",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/attribcreate2",
       "parm": "string1",
       "value": "path_surface",
       "raw_value": "path_surface"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/attribdelete1",
-      "parm": "negate",
-      "value": 1,
-      "raw_value": "on"
-    },
-    {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/attribdelete1",
-      "parm": "ptdel",
-      "value": "P",
-      "raw_value": "P"
-    },
-    {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/attribdelete1",
-      "parm": "vtxdel",
-      "value": "uv N",
-      "raw_value": "uv N"
-    },
-    {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/attribdelete1",
-      "parm": "primdel",
-      "value": "path Cd",
-      "raw_value": "path Cd"
-    },
-    {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/board_normals",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/board_normals",
       "parm": "cuspangle",
       "value": 36.0,
       "raw_value": "36"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/edge_paper",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/edge_paper",
       "parm": "class",
       "value": 1,
       "raw_value": "primitive"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/edge_paper",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/edge_paper",
       "parm": "snippet",
       "value": "See vex/edge_paper.vfl",
       "raw_value": "See vex/edge_paper.vfl",
       "source": "vex/edge_paper.vfl"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "points",
       "value": 146,
       "raw_value": "146"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prims",
       "value": 43,
       "raw_value": "43"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim0",
       "value": "0 1 2 3",
       "raw_value": "0 1 2 3"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed0",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt0x",
       "value": -0.15,
       "raw_value": "-ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt0z",
       "value": 0.0,
       "raw_value": "0",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt1x",
       "value": -0.15,
       "raw_value": "-ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt1z",
       "value": 0.04400000000000001,
       "raw_value": "ch('../widthz')*(.28-.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt2x",
       "value": -0.147525,
       "raw_value": "-ch('../lengthx')/2+(min(ch('../heighty')*.05,ch('../widthz')*.02))-((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt2z",
       "value": 0.04400000000000001,
       "raw_value": "ch('../widthz')*(.28-.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt3x",
       "value": -0.147525,
       "raw_value": "-ch('../lengthx')/2+(min(ch('../heighty')*.05,ch('../widthz')*.02))-((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt3z",
       "value": 0.0,
       "raw_value": "0",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt4x",
       "value": -0.15,
       "raw_value": "-ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt4z",
       "value": 0.068,
       "raw_value": "ch('../widthz')*(.28+.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt5x",
       "value": -0.147525,
       "raw_value": "-ch('../lengthx')/2+(min(ch('../heighty')*.05,ch('../widthz')*.02))-((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt5z",
       "value": 0.068,
       "raw_value": "ch('../widthz')*(.28+.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt6x",
       "value": -0.15,
       "raw_value": "-ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt6z",
       "value": 0.13199999999999998,
       "raw_value": "ch('../widthz')*(.72-.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt7x",
       "value": -0.147525,
       "raw_value": "-ch('../lengthx')/2+(min(ch('../heighty')*.05,ch('../widthz')*.02))-((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt7z",
       "value": 0.13199999999999998,
       "raw_value": "ch('../widthz')*(.72-.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt8x",
       "value": -0.15,
       "raw_value": "-ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt8z",
       "value": 0.15600000000000003,
       "raw_value": "ch('../widthz')*(.72+.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt9x",
       "value": -0.147525,
       "raw_value": "-ch('../lengthx')/2+(min(ch('../heighty')*.05,ch('../widthz')*.02))-((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt9z",
       "value": 0.15600000000000003,
       "raw_value": "ch('../widthz')*(.72+.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt10x",
       "value": -0.15,
       "raw_value": "-ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt10z",
       "value": 0.2,
       "raw_value": "ch('../widthz')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt11x",
       "value": -0.147525,
       "raw_value": "-ch('../lengthx')/2+(min(ch('../heighty')*.05,ch('../widthz')*.02))-((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt11z",
       "value": 0.2,
       "raw_value": "ch('../widthz')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt12x",
       "value": -0.146475,
       "raw_value": "-ch('../lengthx')/2+(min(ch('../heighty')*.05,ch('../widthz')*.02))+((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt12z",
       "value": 0.04400000000000001,
       "raw_value": "ch('../widthz')*(.28-.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt13x",
       "value": -0.146475,
       "raw_value": "-ch('../lengthx')/2+(min(ch('../heighty')*.05,ch('../widthz')*.02))+((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt13z",
       "value": 0.0,
       "raw_value": "0",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt14x",
       "value": -0.146475,
       "raw_value": "-ch('../lengthx')/2+(min(ch('../heighty')*.05,ch('../widthz')*.02))+((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt14z",
       "value": 0.13199999999999998,
       "raw_value": "ch('../widthz')*(.72-.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt15x",
       "value": -0.146475,
       "raw_value": "-ch('../lengthx')/2+(min(ch('../heighty')*.05,ch('../widthz')*.02))+((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt15z",
       "value": 0.068,
       "raw_value": "ch('../widthz')*(.28+.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt16x",
       "value": -0.146475,
       "raw_value": "-ch('../lengthx')/2+(min(ch('../heighty')*.05,ch('../widthz')*.02))+((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt16z",
       "value": 0.2,
       "raw_value": "ch('../widthz')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt17x",
       "value": -0.146475,
       "raw_value": "-ch('../lengthx')/2+(min(ch('../heighty')*.05,ch('../widthz')*.02))+((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt17z",
       "value": 0.15600000000000003,
       "raw_value": "ch('../widthz')*(.72+.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt18x",
       "value": 0.146475,
       "raw_value": "ch('../lengthx')/2-(min(ch('../heighty')*.05,ch('../widthz')*.02))-((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt18z",
       "value": 0.04400000000000001,
       "raw_value": "ch('../widthz')*(.28-.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt19x",
       "value": 0.146475,
       "raw_value": "ch('../lengthx')/2-(min(ch('../heighty')*.05,ch('../widthz')*.02))-((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt19z",
       "value": 0.0,
       "raw_value": "0",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt20x",
       "value": 0.146475,
       "raw_value": "ch('../lengthx')/2-(min(ch('../heighty')*.05,ch('../widthz')*.02))-((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt20z",
       "value": 0.068,
       "raw_value": "ch('../widthz')*(.28+.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt21x",
       "value": 0.146475,
       "raw_value": "ch('../lengthx')/2-(min(ch('../heighty')*.05,ch('../widthz')*.02))-((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt21z",
       "value": 0.13199999999999998,
       "raw_value": "ch('../widthz')*(.72-.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt22x",
       "value": 0.146475,
       "raw_value": "ch('../lengthx')/2-(min(ch('../heighty')*.05,ch('../widthz')*.02))-((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt22z",
       "value": 0.15600000000000003,
       "raw_value": "ch('../widthz')*(.72+.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt23x",
       "value": 0.146475,
       "raw_value": "ch('../lengthx')/2-(min(ch('../heighty')*.05,ch('../widthz')*.02))-((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt23z",
       "value": 0.2,
       "raw_value": "ch('../widthz')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt24x",
       "value": 0.147525,
       "raw_value": "ch('../lengthx')/2-(min(ch('../heighty')*.05,ch('../widthz')*.02))+((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt24z",
       "value": 0.04400000000000001,
       "raw_value": "ch('../widthz')*(.28-.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt25x",
       "value": 0.147525,
       "raw_value": "ch('../lengthx')/2-(min(ch('../heighty')*.05,ch('../widthz')*.02))+((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt25z",
       "value": 0.0,
       "raw_value": "0",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt26x",
       "value": 0.147525,
       "raw_value": "ch('../lengthx')/2-(min(ch('../heighty')*.05,ch('../widthz')*.02))+((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt26z",
       "value": 0.13199999999999998,
       "raw_value": "ch('../widthz')*(.72-.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt27x",
       "value": 0.147525,
       "raw_value": "ch('../lengthx')/2-(min(ch('../heighty')*.05,ch('../widthz')*.02))+((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt27z",
       "value": 0.068,
       "raw_value": "ch('../widthz')*(.28+.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt28x",
       "value": 0.147525,
       "raw_value": "ch('../lengthx')/2-(min(ch('../heighty')*.05,ch('../widthz')*.02))+((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt28z",
       "value": 0.2,
       "raw_value": "ch('../widthz')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt29x",
       "value": 0.147525,
       "raw_value": "ch('../lengthx')/2-(min(ch('../heighty')*.05,ch('../widthz')*.02))+((min(ch('../heighty')*.05,ch('../widthz')*.02))*.35)/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt29z",
       "value": 0.15600000000000003,
       "raw_value": "ch('../widthz')*(.72+.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt30x",
       "value": 0.15,
       "raw_value": "ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt30z",
       "value": 0.04400000000000001,
       "raw_value": "ch('../widthz')*(.28-.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt31x",
       "value": 0.15,
       "raw_value": "ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt31z",
       "value": 0.0,
       "raw_value": "0",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt32x",
       "value": 0.15,
       "raw_value": "ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt32z",
       "value": 0.068,
       "raw_value": "ch('../widthz')*(.28+.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt33x",
       "value": 0.15,
       "raw_value": "ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt33z",
       "value": 0.13199999999999998,
       "raw_value": "ch('../widthz')*(.72-.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt34x",
       "value": 0.15,
       "raw_value": "ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt34z",
       "value": 0.15600000000000003,
       "raw_value": "ch('../widthz')*(.72+.06)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt35x",
       "value": 0.15,
       "raw_value": "ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt35z",
       "value": 0.2,
       "raw_value": "ch('../widthz')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt36x",
       "value": -0.15,
       "raw_value": "-ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt36z",
       "value": -0.06,
       "raw_value": "-ch('../heighty')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt37x",
       "value": -0.15,
       "raw_value": "-1*(ch('../lengthx')/2)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt37z",
       "value": -0.058499999999999996,
       "raw_value": "-ch('../heighty')+ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt38x",
       "value": -0.15,
       "raw_value": "-1*(ch('../lengthx')/2)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt38z",
       "value": -0.0015,
       "raw_value": "-ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt39x",
       "value": 0.15,
       "raw_value": "1*(ch('../lengthx')/2)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt39z",
       "value": -0.0015,
       "raw_value": "-ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt40x",
       "value": 0.15,
       "raw_value": "1*(ch('../lengthx')/2)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt40z",
       "value": -0.058499999999999996,
       "raw_value": "-ch('../heighty')+ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt41x",
       "value": 0.15,
       "raw_value": "ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt41z",
       "value": -0.06,
       "raw_value": "-ch('../heighty')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt42x",
       "value": -0.15,
       "raw_value": "-1*(ch('../lengthx')/2)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt42z",
       "value": 0.2015,
       "raw_value": "ch('../widthz')+ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt43x",
       "value": -0.15,
       "raw_value": "-1*(ch('../lengthx')/2)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt43z",
       "value": 0.2585,
       "raw_value": "ch('../widthz')+ch('../heighty')-ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt44x",
       "value": -0.15,
       "raw_value": "-ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt44z",
       "value": 0.26,
       "raw_value": "ch('../widthz')+ch('../heighty')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt45x",
       "value": 0.15,
       "raw_value": "ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt45z",
       "value": 0.26,
       "raw_value": "ch('../widthz')+ch('../heighty')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt46x",
       "value": 0.15,
       "raw_value": "1*(ch('../lengthx')/2)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt46z",
       "value": 0.2585,
       "raw_value": "ch('../widthz')+ch('../heighty')-ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt47x",
       "value": 0.15,
       "raw_value": "1*(ch('../lengthx')/2)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt47z",
       "value": 0.2015,
       "raw_value": "ch('../widthz')+ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt48x",
       "value": -0.15,
       "raw_value": "-1*(ch('../lengthx')/2)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt48z",
       "value": 0.2615,
       "raw_value": "ch('../widthz')+ch('../heighty')+ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt49x",
       "value": -0.15,
       "raw_value": "-1*(ch('../lengthx')/2)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt49z",
       "value": 0.4585,
       "raw_value": "2*ch('../widthz')+ch('../heighty')-ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt50x",
       "value": -0.15,
       "raw_value": "-ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt50z",
       "value": 0.46,
       "raw_value": "2*ch('../widthz')+ch('../heighty')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt51x",
       "value": 0.15,
       "raw_value": "ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt51z",
       "value": 0.46,
       "raw_value": "2*ch('../widthz')+ch('../heighty')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt52x",
       "value": 0.15,
       "raw_value": "1*(ch('../lengthx')/2)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt52z",
       "value": 0.4585,
       "raw_value": "2*ch('../widthz')+ch('../heighty')-ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt53x",
       "value": 0.15,
       "raw_value": "1*(ch('../lengthx')/2)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt53z",
       "value": 0.2615,
       "raw_value": "ch('../widthz')+ch('../heighty')+ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt54x",
       "value": -0.15,
       "raw_value": "-ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt54z",
       "value": 0.52,
       "raw_value": "2*ch('../widthz')+2*ch('../heighty')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt55x",
       "value": 0.15,
       "raw_value": "ch('../lengthx')/2",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt55z",
       "value": 0.52,
       "raw_value": "2*ch('../widthz')+2*ch('../heighty')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt56x",
       "value": -0.21,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty'))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt56z",
       "value": 0.0,
       "raw_value": "0",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt57x",
       "value": -0.21,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty'))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt57z",
       "value": 0.2,
       "raw_value": "ch('../widthz')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt58x",
       "value": -0.213,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt58z",
       "value": 0.0,
       "raw_value": "0",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt59x",
       "value": -0.213,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt59z",
       "value": 0.0015,
       "raw_value": "ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt60x",
       "value": -0.213,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt60z",
       "value": 0.1985,
       "raw_value": "ch('../widthz')-ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt61x",
       "value": -0.213,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt61z",
       "value": 0.2,
       "raw_value": "ch('../widthz')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt62x",
       "value": -0.268,
       "raw_value": "-1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02))-(min(ch('../heighty')*.1,ch('../widthz')*.025)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt62z",
       "value": 0.0015,
       "raw_value": "ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt63x",
       "value": -0.268,
       "raw_value": "-1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02))-(min(ch('../heighty')*.1,ch('../widthz')*.025)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt63z",
       "value": 0.046000000000000006,
       "raw_value": "(ch('../widthz')*.28)-ch('../widthz')*.05",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt64x",
       "value": -0.268,
       "raw_value": "-1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02))-(min(ch('../heighty')*.1,ch('../widthz')*.025)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt64z",
       "value": 0.066,
       "raw_value": "(ch('../widthz')*.28)+ch('../widthz')*.05",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt65x",
       "value": -0.268,
       "raw_value": "-1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02))-(min(ch('../heighty')*.1,ch('../widthz')*.025)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt65z",
       "value": 0.13399999999999998,
       "raw_value": "(ch('../widthz')*.72)-ch('../widthz')*.05",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt66x",
       "value": -0.268,
       "raw_value": "-1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02))-(min(ch('../heighty')*.1,ch('../widthz')*.025)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt66z",
       "value": 0.154,
       "raw_value": "(ch('../widthz')*.72)+ch('../widthz')*.05",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt67x",
       "value": -0.268,
       "raw_value": "-1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02))-(min(ch('../heighty')*.1,ch('../widthz')*.025)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt67z",
       "value": 0.1985,
       "raw_value": "ch('../widthz')-ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt68x",
       "value": -0.273,
       "raw_value": "-1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt68z",
       "value": 0.04700000000000001,
       "raw_value": "(ch('../widthz')*.28)-ch('../widthz')*.045",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt69x",
       "value": -0.273,
       "raw_value": "-1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt69z",
       "value": 0.065,
       "raw_value": "(ch('../widthz')*.28)+ch('../widthz')*.045",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt70x",
       "value": -0.273,
       "raw_value": "-1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt70z",
       "value": 0.13499999999999998,
       "raw_value": "(ch('../widthz')*.72)-ch('../widthz')*.045",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt71x",
       "value": -0.273,
       "raw_value": "-1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt71z",
       "value": 0.153,
       "raw_value": "(ch('../widthz')*.72)+ch('../widthz')*.045",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt72x",
       "value": -0.20099999999999998,
       "raw_value": "-1*(ch('../lengthx')/2+min(ch('../heighty')*.85,ch('../widthz')*.4))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt72z",
       "value": -0.0468,
       "raw_value": "-ch('../heighty')*.78",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt73x",
       "value": -0.20099999999999998,
       "raw_value": "-1*(ch('../lengthx')/2+min(ch('../heighty')*.85,ch('../widthz')*.4))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt73z",
       "value": -0.0096,
       "raw_value": "-ch('../heighty')*.16",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt74x",
       "value": -0.20099999999999998,
       "raw_value": "-1*(ch('../lengthx')/2+min(ch('../heighty')*.85,ch('../widthz')*.4))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt74z",
       "value": 0.2096,
       "raw_value": "ch('../widthz')+ch('../heighty')*.16",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt75x",
       "value": -0.20099999999999998,
       "raw_value": "-1*(ch('../lengthx')/2+min(ch('../heighty')*.85,ch('../widthz')*.4))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt75z",
       "value": 0.24680000000000002,
       "raw_value": "ch('../widthz')+ch('../heighty')*.78",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt76x",
       "value": -0.19319999999999998,
       "raw_value": "-1*(ch('../lengthx')/2+min(ch('../heighty')*.72,ch('../widthz')*.3))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt76z",
       "value": 0.272,
       "raw_value": "ch('../widthz')+ch('../heighty')+ch('../heighty')*.20",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt77x",
       "value": -0.19319999999999998,
       "raw_value": "-1*(ch('../lengthx')/2+min(ch('../heighty')*.72,ch('../widthz')*.3))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt77z",
       "value": 0.448,
       "raw_value": "2*ch('../widthz')+ch('../heighty')-ch('../heighty')*.20",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt78x",
       "value": -0.1576666666656,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.1597222222)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt78z",
       "value": 0.461076475696,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.0179412616",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt79x",
       "value": -0.1646666666688,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.3055555556)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt79z",
       "value": 0.46248680555800004,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.0414467593",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt80x",
       "value": -0.17099999999999999,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.4375000000)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt80z",
       "value": 0.46420234375,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.0700390625",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt81x",
       "value": -0.1766666666688,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.5555555556)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt81z",
       "value": 0.46619444444200003,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.1032407407",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt82x",
       "value": -0.1816666666656,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.6597222222)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt82z",
       "value": 0.468434461804,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.1405743634",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt83x",
       "value": -0.186,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.7500000000)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt83z",
       "value": 0.47089375,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.1815625000",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt84x",
       "value": -0.1896666666672,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.8263888889)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt84z",
       "value": 0.47354366319400004,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.2257277199",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt85x",
       "value": -0.1926666666672,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.8888888889)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt85z",
       "value": 0.476355555556,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.2725925926",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt86x",
       "value": -0.195,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.9375000000)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt86z",
       "value": 0.47930078125000003,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.3216796875",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt87x",
       "value": -0.1966666666656,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.9722222222)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt87z",
       "value": 0.48235069444600004,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.3725115741",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt88x",
       "value": -0.1976666666688,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.9930555556)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt88z",
       "value": 0.485476649308,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.4246108218",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt89x",
       "value": -0.198,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*1.0000000000)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt89z",
       "value": 0.48865000000000003,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.4775000000",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt90x",
       "value": -0.1976666666688,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.9930555556)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt90z",
       "value": 0.491842100692,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.5307016782",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt91x",
       "value": -0.1966666666656,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.9722222222)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt91z",
       "value": 0.495024305554,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.5837384259",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt92x",
       "value": -0.195,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.9375000000)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt92z",
       "value": 0.49816796875,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.6361328125",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt93x",
       "value": -0.1926666666672,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.8888888889)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt93z",
       "value": 0.5012444444440001,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.6874074074",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt94x",
       "value": -0.1896666666672,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.8263888889)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt94z",
       "value": 0.504225086806,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.7370847801",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt95x",
       "value": -0.186,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.7500000000)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt95z",
       "value": 0.50708125,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.7846875000",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt96x",
       "value": -0.1816666666656,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.6597222222)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt96z",
       "value": 0.509784288196,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.8297381366",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt97x",
       "value": -0.1766666666688,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.5555555556)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt97z",
       "value": 0.5123055555580001,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.8717592593",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt98x",
       "value": -0.17099999999999999,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.4375000000)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt98z",
       "value": 0.51461640625,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.9102734375",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt99x",
       "value": -0.1646666666688,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.3055555556)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt99z",
       "value": 0.516688194442,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.9448032407",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt100x",
       "value": -0.1576666666656,
       "raw_value": "-1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.1597222222)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt100z",
       "value": 0.518492274304,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.9748712384",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt101x",
       "value": 0.21,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty'))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt101z",
       "value": 0.2,
       "raw_value": "ch('../widthz')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt102x",
       "value": 0.21,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty'))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt102z",
       "value": 0.0,
       "raw_value": "0",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt103x",
       "value": 0.213,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt103z",
       "value": 0.2,
       "raw_value": "ch('../widthz')",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt104x",
       "value": 0.213,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt104z",
       "value": 0.1985,
       "raw_value": "ch('../widthz')-ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt105x",
       "value": 0.213,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt105z",
       "value": 0.0015,
       "raw_value": "ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt106x",
       "value": 0.213,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt106z",
       "value": 0.0,
       "raw_value": "0",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt107x",
       "value": 0.268,
       "raw_value": "1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02))-(min(ch('../heighty')*.1,ch('../widthz')*.025)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt107z",
       "value": 0.1985,
       "raw_value": "ch('../widthz')-ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt108x",
       "value": 0.268,
       "raw_value": "1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02))-(min(ch('../heighty')*.1,ch('../widthz')*.025)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt108z",
       "value": 0.154,
       "raw_value": "(ch('../widthz')*.72)+ch('../widthz')*.05",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt109x",
       "value": 0.268,
       "raw_value": "1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02))-(min(ch('../heighty')*.1,ch('../widthz')*.025)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt109z",
       "value": 0.13399999999999998,
       "raw_value": "(ch('../widthz')*.72)-ch('../widthz')*.05",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt110x",
       "value": 0.268,
       "raw_value": "1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02))-(min(ch('../heighty')*.1,ch('../widthz')*.025)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt110z",
       "value": 0.066,
       "raw_value": "(ch('../widthz')*.28)+ch('../widthz')*.05",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt111x",
       "value": 0.268,
       "raw_value": "1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02))-(min(ch('../heighty')*.1,ch('../widthz')*.025)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt111z",
       "value": 0.046000000000000006,
       "raw_value": "(ch('../widthz')*.28)-ch('../widthz')*.05",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt112x",
       "value": 0.268,
       "raw_value": "1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02))-(min(ch('../heighty')*.1,ch('../widthz')*.025)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt112z",
       "value": 0.0015,
       "raw_value": "ch('../heighty')*.025",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt113x",
       "value": 0.273,
       "raw_value": "1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt113z",
       "value": 0.065,
       "raw_value": "(ch('../widthz')*.28)+ch('../widthz')*.045",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt114x",
       "value": 0.273,
       "raw_value": "1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt114z",
       "value": 0.04700000000000001,
       "raw_value": "(ch('../widthz')*.28)-ch('../widthz')*.045",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt115x",
       "value": 0.273,
       "raw_value": "1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt115z",
       "value": 0.153,
       "raw_value": "(ch('../widthz')*.72)+ch('../widthz')*.045",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt116x",
       "value": 0.273,
       "raw_value": "1*(ch('../lengthx')/2+2*ch('../heighty')+(min(ch('../heighty')*.05,ch('../widthz')*.02)))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt116z",
       "value": 0.13499999999999998,
       "raw_value": "(ch('../widthz')*.72)-ch('../widthz')*.045",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt117x",
       "value": 0.20099999999999998,
       "raw_value": "1*(ch('../lengthx')/2+min(ch('../heighty')*.85,ch('../widthz')*.4))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt117z",
       "value": -0.0096,
       "raw_value": "-ch('../heighty')*.16",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt118x",
       "value": 0.20099999999999998,
       "raw_value": "1*(ch('../lengthx')/2+min(ch('../heighty')*.85,ch('../widthz')*.4))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt118z",
       "value": -0.0468,
       "raw_value": "-ch('../heighty')*.78",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt119x",
       "value": 0.20099999999999998,
       "raw_value": "1*(ch('../lengthx')/2+min(ch('../heighty')*.85,ch('../widthz')*.4))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt119z",
       "value": 0.24680000000000002,
       "raw_value": "ch('../widthz')+ch('../heighty')*.78",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt120x",
       "value": 0.20099999999999998,
       "raw_value": "1*(ch('../lengthx')/2+min(ch('../heighty')*.85,ch('../widthz')*.4))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt120z",
       "value": 0.2096,
       "raw_value": "ch('../widthz')+ch('../heighty')*.16",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt121x",
       "value": 0.19319999999999998,
       "raw_value": "1*(ch('../lengthx')/2+min(ch('../heighty')*.72,ch('../widthz')*.3))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt121z",
       "value": 0.448,
       "raw_value": "2*ch('../widthz')+ch('../heighty')-ch('../heighty')*.20",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt122x",
       "value": 0.19319999999999998,
       "raw_value": "1*(ch('../lengthx')/2+min(ch('../heighty')*.72,ch('../widthz')*.3))",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt122z",
       "value": 0.272,
       "raw_value": "ch('../widthz')+ch('../heighty')+ch('../heighty')*.20",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt123x",
       "value": 0.1576666666656,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.1597222222)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt123z",
       "value": 0.518492274304,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.9748712384",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt124x",
       "value": 0.1646666666688,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.3055555556)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt124z",
       "value": 0.516688194442,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.9448032407",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt125x",
       "value": 0.17099999999999999,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.4375000000)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt125z",
       "value": 0.51461640625,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.9102734375",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt126x",
       "value": 0.1766666666688,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.5555555556)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt126z",
       "value": 0.5123055555580001,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.8717592593",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt127x",
       "value": 0.1816666666656,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.6597222222)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt127z",
       "value": 0.509784288196,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.8297381366",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt128x",
       "value": 0.186,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.7500000000)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt128z",
       "value": 0.50708125,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.7846875000",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt129x",
       "value": 0.1896666666672,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.8263888889)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt129z",
       "value": 0.504225086806,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.7370847801",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt130x",
       "value": 0.1926666666672,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.8888888889)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt130z",
       "value": 0.5012444444440001,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.6874074074",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt131x",
       "value": 0.195,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.9375000000)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt131z",
       "value": 0.49816796875,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.6361328125",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt132x",
       "value": 0.1966666666656,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.9722222222)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt132z",
       "value": 0.495024305554,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.5837384259",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt133x",
       "value": 0.1976666666688,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.9930555556)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt133z",
       "value": 0.491842100692,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.5307016782",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt134x",
       "value": 0.198,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*1.0000000000)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt134z",
       "value": 0.48865000000000003,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.4775000000",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt135x",
       "value": 0.1976666666688,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.9930555556)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt135z",
       "value": 0.485476649308,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.4246108218",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt136x",
       "value": 0.1966666666656,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.9722222222)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt136z",
       "value": 0.48235069444600004,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.3725115741",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt137x",
       "value": 0.195,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.9375000000)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt137z",
       "value": 0.47930078125000003,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.3216796875",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt138x",
       "value": 0.1926666666672,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.8888888889)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt138z",
       "value": 0.476355555556,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.2725925926",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt139x",
       "value": 0.1896666666672,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.8263888889)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt139z",
       "value": 0.47354366319400004,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.2257277199",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt140x",
       "value": 0.186,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.7500000000)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt140z",
       "value": 0.47089375,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.1815625000",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt141x",
       "value": 0.1816666666656,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.6597222222)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt141z",
       "value": 0.468434461804,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.1405743634",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt142x",
       "value": 0.1766666666688,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.5555555556)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt142z",
       "value": 0.46619444444200003,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.1032407407",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt143x",
       "value": 0.17099999999999999,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.4375000000)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt143z",
       "value": 0.46420234375,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.0700390625",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt144x",
       "value": 0.1646666666688,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.3055555556)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt144z",
       "value": 0.46248680555800004,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.0414467593",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt145x",
       "value": 0.1576666666656,
       "raw_value": "1*(ch('../lengthx')/2+ch('../heighty')*ch('../ear_ratio')*0.1597222222)",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "pt145z",
       "value": 0.461076475696,
       "raw_value": "2*ch('../widthz')+ch('../heighty')+ch('../heighty')*0.0179412616",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim1",
       "value": "1 4 5 2",
       "raw_value": "1 4 5 2"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed1",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim2",
       "value": "4 6 7 5",
       "raw_value": "4 6 7 5"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed2",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim3",
       "value": "6 8 9 7",
       "raw_value": "6 8 9 7"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed3",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim4",
       "value": "8 10 11 9",
       "raw_value": "8 10 11 9"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed4",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim5",
       "value": "3 2 12 13",
       "raw_value": "3 2 12 13"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed5",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim6",
       "value": "5 7 14 15",
       "raw_value": "5 7 14 15"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed6",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim7",
       "value": "9 11 16 17",
       "raw_value": "9 11 16 17"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed7",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim8",
       "value": "13 12 18 19",
       "raw_value": "13 12 18 19"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed8",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim9",
       "value": "12 15 20 18",
       "raw_value": "12 15 20 18"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed9",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim10",
       "value": "15 14 21 20",
       "raw_value": "15 14 21 20"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed10",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim11",
       "value": "14 17 22 21",
       "raw_value": "14 17 22 21"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed11",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim12",
       "value": "17 16 23 22",
       "raw_value": "17 16 23 22"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed12",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim13",
       "value": "19 18 24 25",
       "raw_value": "19 18 24 25"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed13",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim14",
       "value": "20 21 26 27",
       "raw_value": "20 21 26 27"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed14",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim15",
       "value": "22 23 28 29",
       "raw_value": "22 23 28 29"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed15",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim16",
       "value": "25 24 30 31",
       "raw_value": "25 24 30 31"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed16",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim17",
       "value": "24 27 32 30",
       "raw_value": "24 27 32 30"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed17",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim18",
       "value": "27 26 33 32",
       "raw_value": "27 26 33 32"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed18",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim19",
       "value": "26 29 34 33",
       "raw_value": "26 29 34 33"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed19",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim20",
       "value": "29 28 35 34",
       "raw_value": "29 28 35 34"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed20",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim21",
       "value": "36 37 38 0 3 13 19 25 31 39 40 41",
       "raw_value": "36 37 38 0 3 13 19 25 31 39 40 41"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed21",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim22",
       "value": "10 42 43 44 45 46 47 35 28 23 16 11",
       "raw_value": "10 42 43 44 45 46 47 35 28 23 16 11"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed22",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim23",
       "value": "44 48 49 50 51 52 53 45",
       "raw_value": "44 48 49 50 51 52 53 45"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed23",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim24",
       "value": "50 54 55 51",
       "raw_value": "50 54 55 51"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed24",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim25",
       "value": "56 57 10 8 6 4 1 0",
       "raw_value": "56 57 10 8 6 4 1 0"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed25",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim26",
       "value": "58 59 60 61 57 56",
       "raw_value": "58 59 60 61 57 56"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed26",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim27",
       "value": "62 63 64 65 66 67 60 59",
       "raw_value": "62 63 64 65 66 67 60 59"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed27",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim28",
       "value": "63 68 69 64",
       "raw_value": "63 68 69 64"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed28",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim29",
       "value": "65 70 71 66",
       "raw_value": "65 70 71 66"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed29",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim30",
       "value": "72 73 38 37",
       "raw_value": "72 73 38 37"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed30",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim31",
       "value": "74 75 43 42",
       "raw_value": "74 75 43 42"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed31",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim32",
       "value": "76 77 49 48",
       "raw_value": "76 77 49 48"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed32",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim33",
       "value": "50 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 54",
       "raw_value": "50 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 54"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed33",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim34",
       "value": "31 30 32 33 34 35 101 102",
       "raw_value": "31 30 32 33 34 35 101 102"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed34",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim35",
       "value": "102 101 103 104 105 106",
       "raw_value": "102 101 103 104 105 106"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed35",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim36",
       "value": "105 104 107 108 109 110 111 112",
       "raw_value": "105 104 107 108 109 110 111 112"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed36",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim37",
       "value": "110 113 114 111",
       "raw_value": "110 113 114 111"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed37",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim38",
       "value": "108 115 116 109",
       "raw_value": "108 115 116 109"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed38",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim39",
       "value": "40 39 117 118",
       "raw_value": "40 39 117 118"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed39",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim40",
       "value": "47 46 119 120",
       "raw_value": "47 46 119 120"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed40",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim41",
       "value": "53 52 121 122",
       "raw_value": "53 52 121 122"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed41",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "prim42",
       "value": "55 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 51",
       "raw_value": "55 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 51"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/flat_blank_topology",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/flat_blank_topology",
       "parm": "closed42",
       "value": 1,
       "raw_value": "on"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/follow_fold",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/follow_fold",
       "parm": "snippet",
       "value": "See vex/follow_fold.vfl",
       "raw_value": "See vex/follow_fold.vfl",
       "source": "vex/follow_fold.vfl"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/matchsize1",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/matchsize1",
       "parm": "justify_y",
       "value": 1,
       "raw_value": "min"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/matchsize1",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/matchsize1",
       "parm": "offset_y",
       "value": 0.0001,
       "raw_value": "0.0001"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/normal1",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/normal1",
       "parm": "method",
       "value": 2,
       "raw_value": "2"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/output0",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/output0",
       "parm": "outputidx",
       "value": 0,
       "raw_value": "0"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/output1",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/output1",
       "parm": "outputidx",
       "value": 1,
       "raw_value": "1"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/output2",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/output2",
       "parm": "outputidx",
       "value": 2,
       "raw_value": "2"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/output3",
-      "parm": "outputidx",
-      "value": 3,
-      "raw_value": "3"
-    },
-    {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "numnames",
       "value": 43,
       "raw_value": "43"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group1",
       "value": "0",
       "raw_value": "0"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name1",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group2",
       "value": "1",
       "raw_value": "1"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name2",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group3",
       "value": "2",
       "raw_value": "2"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name3",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group4",
       "value": "3",
       "raw_value": "3"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name4",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group5",
       "value": "4",
       "raw_value": "4"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name5",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group6",
       "value": "5",
       "raw_value": "5"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name6",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group7",
       "value": "6",
       "raw_value": "6"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name7",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group8",
       "value": "7",
       "raw_value": "7"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name8",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group9",
       "value": "8",
       "raw_value": "8"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name9",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group10",
       "value": "9",
       "raw_value": "9"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name10",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group11",
       "value": "10",
       "raw_value": "10"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name11",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group12",
       "value": "11",
       "raw_value": "11"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name12",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group13",
       "value": "12",
       "raw_value": "12"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name13",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group14",
       "value": "13",
       "raw_value": "13"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name14",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group15",
       "value": "14",
       "raw_value": "14"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name15",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group16",
       "value": "15",
       "raw_value": "15"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name16",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group17",
       "value": "16",
       "raw_value": "16"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name17",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group18",
       "value": "17",
       "raw_value": "17"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name18",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group19",
       "value": "18",
       "raw_value": "18"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name19",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group20",
       "value": "19",
       "raw_value": "19"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name20",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group21",
       "value": "20",
       "raw_value": "20"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name21",
       "value": "base",
       "raw_value": "base"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group22",
       "value": "21",
       "raw_value": "21"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name22",
       "value": "front_wall",
       "raw_value": "front_wall"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group23",
       "value": "22",
       "raw_value": "22"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name23",
       "value": "rear_wall",
       "raw_value": "rear_wall"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group24",
       "value": "23",
       "raw_value": "23"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name24",
       "value": "lid",
       "raw_value": "lid"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group25",
       "value": "24",
       "raw_value": "24"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name25",
       "value": "front_apron",
       "raw_value": "front_apron"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group26",
       "value": "25",
       "raw_value": "25"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name26",
       "value": "left_outer_wall",
       "raw_value": "left_outer_wall"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group27",
       "value": "26",
       "raw_value": "26"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name27",
       "value": "left_roll_bridge",
       "raw_value": "left_roll_bridge"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group28",
       "value": "27",
       "raw_value": "27"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name28",
       "value": "left_inner_wall",
       "raw_value": "left_inner_wall"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group29",
       "value": "28",
       "raw_value": "28"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name29",
       "value": "left_lock_0",
       "raw_value": "left_lock_0"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group30",
       "value": "29",
       "raw_value": "29"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name30",
       "value": "left_lock_1",
       "raw_value": "left_lock_1"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group31",
       "value": "30",
       "raw_value": "30"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name31",
       "value": "left_front_corner",
       "raw_value": "left_front_corner"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group32",
       "value": "31",
       "raw_value": "31"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name32",
       "value": "left_rear_corner",
       "raw_value": "left_rear_corner"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group33",
       "value": "32",
       "raw_value": "32"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name33",
       "value": "left_lid_wing",
       "raw_value": "left_lid_wing"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group34",
       "value": "33",
       "raw_value": "33"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name34",
       "value": "left_apron_ear",
       "raw_value": "left_apron_ear"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group35",
       "value": "34",
       "raw_value": "34"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name35",
       "value": "right_outer_wall",
       "raw_value": "right_outer_wall"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group36",
       "value": "35",
       "raw_value": "35"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name36",
       "value": "right_roll_bridge",
       "raw_value": "right_roll_bridge"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group37",
       "value": "36",
       "raw_value": "36"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name37",
       "value": "right_inner_wall",
       "raw_value": "right_inner_wall"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group38",
       "value": "37",
       "raw_value": "37"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name38",
       "value": "right_lock_0",
       "raw_value": "right_lock_0"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group39",
       "value": "38",
       "raw_value": "38"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name39",
       "value": "right_lock_1",
       "raw_value": "right_lock_1"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group40",
       "value": "39",
       "raw_value": "39"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name40",
       "value": "right_front_corner",
       "raw_value": "right_front_corner"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group41",
       "value": "40",
       "raw_value": "40"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name41",
       "value": "right_rear_corner",
       "raw_value": "right_rear_corner"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group42",
       "value": "41",
       "raw_value": "41"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name42",
       "value": "right_lid_wing",
       "raw_value": "right_lid_wing"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "group43",
       "value": "42",
       "raw_value": "42"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/panel_names",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/panel_names",
       "parm": "name43",
       "value": "right_apron_ear",
       "raw_value": "right_apron_ear"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/preview_or_flutes",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/preview_or_flutes",
       "parm": "input",
       "value": 0,
       "raw_value": "ch(\"../FOLD_CTRL/detail_mode\")",
       "expression_language": "Hscript"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/print_surfaces",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/print_surfaces",
       "parm": "group",
       "value": "cut_edge",
       "raw_value": "cut_edge"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/print_surfaces",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/print_surfaces",
       "parm": "grouptype",
       "value": 4,
       "raw_value": "prims"
     },
     {
-      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE/qa_seams",
+      "node": "/obj/MAILER_BOX/MAILER_BOX_GENERATE_v0_1/qa_seams",
       "parm": "tol3d",
       "value": 3e-07,
       "raw_value": "3e-7"
