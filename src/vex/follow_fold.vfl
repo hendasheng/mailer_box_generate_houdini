@@ -1,0 +1,10 @@
+int a=i@end_a,b=i@end_b,m=detail(0,"skin_offset",0);
+vector A=point(1,"P",a),B=point(1,"P",b);
+vector C=point(1,"P",a+m),D=point(1,"P",b+m);
+vector4 q=p@rimcoord;
+vector top=lerp(A,B,q.x),bot=lerp(C,D,q.x);
+vector N=normalize(top-bot);
+vector T=normalize(B+D-A-C);
+vector I=normalize(cross(N,T));
+v@rest=@P;
+@P=lerp(bot,top,q.y)+normalize(cross(I,N))*q.z+I*q.w;

@@ -1,0 +1,60 @@
+float stage(float f,a,b){return 1.57079632679*smooth(a,b,f);}
+vector spin(vector p,o,axis; float ang){
+    return o+qrotate(quaternion(ang,axis),p-o);
+}
+vector pose(vector src; int r; float s,f,X,H,D; int dir){
+    vector p=src;
+    vector ex={-1,0,0},ez={0,0,-1};
+    float a=dir?0:1;
+    if(r>=1 && r<=4){
+        int rear=(r==2 || r==4);
+        if(r>=3) p=spin(p,a*s*(X-4)*ex,ez,s*stage(f,0,.12));
+        p=spin(p,a*rear*D*ez,ex,(rear?-1:1)*stage(f,.12,.26));
+    }
+    if(r>=5 && r<=7){
+        float roll=f+s*.026*(1-smooth(6.,14.,X-H));
+        float end=stage(roll,.61,.68);
+        if(r==7) p=spin(p,a*s*(X+H+6.6)*ex,ez,s*(1.22*stage(roll,.47,.61)-.22*end));
+        if(r>=6) p=spin(p,a*s*(X+H)*ex,ez,s*(.78*stage(roll,.4,.53)+.22*end));
+        p=spin(p,a*s*X*ex,ez,s*stage(f,.26,.4));
+    }
+    if(r>=8){
+        float opening=clamp(chf("../FOLD_CTRL/lid_open"),0.,1.);
+        // Lock the ear folds to assembly, independent of lid travel.
+        float assembled=smooth(.68,.91,f);
+        float release=smooth(0.,.27,opening);
+        float swing=smooth(.27,1.,opening);
+        float panel=stage(f,.78,.91)*(1.-swing)-radians(chf("../FOLD_CTRL/lid_angle"))*assembled*swing;
+        float apron=stage(f,.91,1.)*(1.-release)-radians(chf("../FOLD_CTRL/apron_angle"))*assembled*smooth(.42,1.,opening);
+        if(r==8 || r==10) p=spin(p,a*s*(X-(r==8?8.22:2))*ex,ez,s*stage(f,.68,.78));
+        if(r>=10) p=spin(p,a*(D*2+H+1.72)*ez,ex,-apron);
+        p=spin(p,a*(D+H)*ez,ex,-panel);
+        p=spin(p,a*D*ez,ex,-stage(f,.12,.26));
+    }
+    return p;
+}
+float f=clamp(chf("../FOLD_CTRL/fold"),0.,1.);
+float X=max(90.,chf("../FOLD_CTRL/size_x")*.5);
+float H=max(40.,chf("../FOLD_CTRL/size_y"));
+float D=chf("../FOLD_CTRL/size_z");
+float t=clamp(chf("../FOLD_CTRL/board_mm"),1.,1.5);
+vector p=v@hinge_mm;
+float s=-sign(p.x);
+int r=i@ra,b=i@rb;
+vector O=pose(p,r,s,f,X,H,D,0);
+vector N=pose({0,1,0},r,s,f,X,H,D,1);
+float halfboard=.5*t;
+if(r!=b){
+    vector n2=pose({0,1,0},b,s,f,X,H,D,1);
+    float u=f@arc_u;
+    float w=sqrt(clamp(.5+.5*dot(N,n2),0.,1.));
+    float width=(r==6 && b==7)?1.25:.98;
+    vector a=pose(v@inward,r,s,f,X,H,D,1);
+    vector c=pose(-v@inward,b,s,f,X,H,D,1);
+    float k=(1-u)*(1-u),l=u*u;
+    O+=width*(k*a+l*c)/(k+l+2*w*u*(1-u));
+    N=normalize(lerp(N,n2,u));
+    float load=clamp((1-w)*3.42,0.,1.);
+    halfboard*=1-.36*load*4*u*(1-u);
+}
+@P=(O+N*halfboard*f@skin)*.001;

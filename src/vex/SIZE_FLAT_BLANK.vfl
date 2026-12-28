@@ -1,0 +1,50 @@
+float X=max(90.,chf("../FOLD_CTRL/size_x")*.5);
+float H=max(40.,chf("../FOLD_CTRL/size_y"));
+float D=chf("../FOLD_CTRL/size_z");
+if(D<40 && @ptnum==0) warning("Z below 40 mm: check tab and slot clearance.");
+float t=clamp(chf("../FOLD_CTRL/board_mm"),1.,1.5);
+vector p=v@pivot_mm;
+float s=sign(p.x);
+float x=abs(p.x),z=-p.z;
+int r=i@ra,b=i@rb;
+if(r==0){
+    if(abs(x-142.15)<.01) x=143.4-.5*t-.22;
+    if(abs(x-144.95)<.01) x=143.4+.5*t+.44;
+}
+if(r==7 && x>271 && x<272) x+=3;
+
+if(r>=5 && r<=7){
+    if(r==7 && x>216.61) x+=2*(H-60);
+    else if(x>=207) x+=H-60;
+}
+// Keep opposite corner tabs apart and the lid's sweep inside the front wall.
+if((r==3 || r==4) && x>146) x=146+min(x-146,.46*D);
+if(r==8 && x>142) x=141.78+(x-141.78)*min(min(1.,H/60.),D/108.);
+if(r==10 && x>148) x=148+(x-148)*min(min(1.,H/60.),D/88.);
+p.x=s*(x+X-150);
+if(r==0 || (r>=5 && r<=7)){
+    if(z>=198) z+=D-200;
+    else if(z>2) z=2+(z-2)*(D-4)/196;
+    if(r==7 && (-v@pivot_mm.z)>3 && (-v@pivot_mm.z)<197 && abs(v@pivot_mm.x)>270){
+        float dz=(-v@pivot_mm.z);
+        float edge=dz<56?44:(dz<100?68:(dz<144?132:156));
+        float inset=abs(v@pivot_mm.x)>275?1.2:.65;
+        z=2+(edge-2)*(D-4)/196+sign(dz-edge)*inset;
+    }
+}else if(r<=4){
+    int rear=(r==2 || r==4);
+    float h=rear?z-200:-z;
+    if(h>=56) h+=H-60;
+    else if(h>2) h*=H/60;
+    z=rear?D+h:-h;
+}else{
+    float q=z-260;
+    if(q>=201.71) q=D+1.72+(q-201.72)*(H-1.44)/58.56;
+    else if(q>100) q+=D-200;
+    z=D+H+q;
+}
+p.z=-z;
+v@hinge_mm=p;
+float width=(r==6 && b==7)?1.25:.98;
+@P=(p+v@inward*width*(1-2*f@arc_u)+set(0,.5*t*f@skin,0))*.001;
+v@rest=@P;

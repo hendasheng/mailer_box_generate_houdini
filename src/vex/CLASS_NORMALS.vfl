@@ -1,0 +1,21 @@
+// Angle-weighted normals, with separate fans at material boundaries.
+int p=i@primnum;
+int kind=prim(0,"part",p);
+vector face=prim_normal(0,p,.5,.5);
+float limit=cos(radians(kind==5?54.0:(kind==0?27.0:16.0)));
+vector sumN=0;
+int pt=vertexpoint(0,@vtxnum);
+vector pos=point(0,"P",pt);
+foreach(int v;pointvertices(0,pt)){
+    int other=vertexprim(0,v);
+    if(int(prim(0,"part",other))!=kind) continue;
+    vector n=prim_normal(0,other,.5,.5);
+    if(dot(face,n)<limit) continue;
+    int pts[]=primpoints(0,other);
+    int j=find(pts,pt);
+    vector a=point(0,"P",pts[(j+1)%len(pts)]);
+    vector b=point(0,"P",pts[(j+len(pts)-1)%len(pts)]);
+    float w=acos(clamp(dot(normalize(a-pos),normalize(b-pos)),-1.,1.));
+    sumN+=n*w;
+}
+v@N=length2(sumN)>1e-12?normalize(sumN):face;

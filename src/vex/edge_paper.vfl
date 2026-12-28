@@ -1,0 +1,11 @@
+int part=i@part;
+i@udim=1003;
+s@print_side="cut_edge";
+s@name=part>3?"flute":"liner_edge";
+i@group_cut_edge=1;
+i@group_flute=part>3;
+@Cd=part==1?set(.74,.46,.245):part==2?set(.36,.19,.08):part==4?set(.70,.39,.16):set(.46,.224,.08);
+foreach(int j;int pt;primpoints(0,@primnum)){
+    vector uv=point(0,"localuv",pt);
+    setvertexattrib(0,"uv",@primnum,j,uv);
+}

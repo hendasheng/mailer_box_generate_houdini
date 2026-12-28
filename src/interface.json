@@ -1,0 +1,336 @@
+{
+  "node_path": "/obj/MAILER_BOX/MAILER_BOX_GENERATE",
+  "type": "mailer_box_generate::0.1",
+  "entry_count": 20,
+  "entries": [
+    {
+      "name": "size_",
+      "label": "尺寸 (mm)",
+      "type": "Float",
+      "num_components": 3,
+      "is_hidden": false,
+      "help": "毫米 | X 宽，Y 高，Z 深。X 最小 180，Y 最小 40。Z 按输入值计算，低于 40 请检查锁舌与折痕间隙。",
+      "conditionals": {},
+      "defaultValue": [
+        300.0,
+        80.0,
+        200.0
+      ],
+      "minValue": 0.0,
+      "maxValue": 10.0,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.XYZW",
+      "look": "parmLook.Vector"
+    },
+    {
+      "name": "board_mm",
+      "label": "Board | 纸厚 mm",
+      "type": "Float",
+      "num_components": 1,
+      "is_hidden": false,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": [
+        1.5
+      ],
+      "minValue": 1.0,
+      "maxValue": 1.5,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "sepparm",
+      "label": "",
+      "type": "Separator",
+      "num_components": 0,
+      "is_hidden": false,
+      "help": "",
+      "conditionals": {},
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "fold",
+      "label": "Fold | 折叠",
+      "type": "Float",
+      "num_components": 1,
+      "is_hidden": false,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": [
+        1.0
+      ],
+      "minValue": 0.0,
+      "maxValue": 1.0,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "sepparm3",
+      "label": "",
+      "type": "Separator",
+      "num_components": 0,
+      "is_hidden": false,
+      "help": "",
+      "conditionals": {},
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "lid_open",
+      "label": "Open | 开合",
+      "type": "Float",
+      "num_components": 1,
+      "is_hidden": false,
+      "help": "0 关闭，1 打开。折叠为 1 时可单独开合盒盖，保持盒身锁定。",
+      "conditionals": {},
+      "defaultValue": [
+        1.0
+      ],
+      "minValue": 0.0,
+      "maxValue": 1.0,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "lid_angle",
+      "label": "1 主盖后仰 (°)",
+      "type": "Float",
+      "num_components": 1,
+      "is_hidden": false,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": [
+        45.0
+      ],
+      "minValue": -30.0,
+      "maxValue": 70.0,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "apron_angle",
+      "label": "2 前盖相对角 (°)",
+      "type": "Float",
+      "num_components": 1,
+      "is_hidden": false,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": [
+        -20.0
+      ],
+      "minValue": -60.0,
+      "maxValue": 60.0,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "sepparm2",
+      "label": "",
+      "type": "Separator",
+      "num_components": 0,
+      "is_hidden": false,
+      "help": "",
+      "conditionals": {},
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "detail_mode",
+      "label": "瓦楞切口 | Detail",
+      "type": "Toggle",
+      "num_components": 1,
+      "is_hidden": false,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "depth",
+      "label": "切口深度 mm",
+      "type": "Float",
+      "num_components": 1,
+      "is_hidden": false,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": [
+        3.5
+      ],
+      "minValue": 3.0,
+      "maxValue": 5.0,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "pitch",
+      "label": "楞距 mm",
+      "type": "Float",
+      "num_components": 1,
+      "is_hidden": false,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": [
+        3.2
+      ],
+      "minValue": 2.8,
+      "maxValue": 5.0,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "liner",
+      "label": "面纸 mm",
+      "type": "Float",
+      "num_components": 1,
+      "is_hidden": false,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": [
+        0.18
+      ],
+      "minValue": 0.12,
+      "maxValue": 0.22,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "medium",
+      "label": "芯纸 mm",
+      "type": "Float",
+      "num_components": 1,
+      "is_hidden": false,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": [
+        0.12
+      ],
+      "minValue": 0.08,
+      "maxValue": 0.15,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "density",
+      "label": "每楞细分",
+      "type": "Int",
+      "num_components": 1,
+      "is_hidden": false,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": [
+        12
+      ],
+      "minValue": 8,
+      "maxValue": 24,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "across",
+      "label": "转向 90°",
+      "type": "Toggle",
+      "num_components": 1,
+      "is_hidden": false,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "lengthx",
+      "label": "Rest lengthx",
+      "type": "Float",
+      "num_components": 1,
+      "is_hidden": true,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": [
+        0.3
+      ],
+      "minValue": 0.0,
+      "maxValue": 10.0,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "heighty",
+      "label": "Rest heighty",
+      "type": "Float",
+      "num_components": 1,
+      "is_hidden": true,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": [
+        0.06
+      ],
+      "minValue": 0.0,
+      "maxValue": 10.0,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "widthz",
+      "label": "Rest widthz",
+      "type": "Float",
+      "num_components": 1,
+      "is_hidden": true,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": [
+        0.2
+      ],
+      "minValue": 0.0,
+      "maxValue": 10.0,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    },
+    {
+      "name": "ear_ratio",
+      "label": "Rest ear_ratio",
+      "type": "Float",
+      "num_components": 1,
+      "is_hidden": true,
+      "help": "",
+      "conditionals": {},
+      "defaultValue": [
+        0.8
+      ],
+      "minValue": 0.0,
+      "maxValue": 10.0,
+      "minIsStrict": false,
+      "maxIsStrict": false,
+      "namingScheme": "parmNamingScheme.Base1",
+      "look": "parmLook.Regular"
+    }
+  ]
+}

@@ -1,0 +1,651 @@
+{
+  "asset_type": "mailer_box_generate::0.1",
+  "version": "0.1.0",
+  "network": {
+    "path": "/obj/MAILER_BOX/MAILER_BOX_GENERATE",
+    "node_count": 33,
+    "nodes": [
+      {
+        "name": "APPLY_CLOSED_OFFSET",
+        "type": "xform",
+        "position": [
+          -11.5281,
+          -6.57191
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "CHECK_MAILER",
+        "type": "intersectionanalysis",
+        "position": [
+          -10.1013,
+          -10.1781
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "CLASS_NORMALS",
+        "type": "attribwrangle",
+        "position": [
+          -11.5311,
+          -4.53401
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "CLOSED_REFERENCE",
+        "type": "attribwrangle",
+        "position": [
+          -15.9311,
+          -5.53401
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "CUT_RIBBONS_REST",
+        "type": "python",
+        "position": [
+          -6.82829,
+          5.65679
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "FOLD_CTRL",
+        "type": "null",
+        "position": [
+          -15.2215,
+          -0.394525
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "OUT_2USD",
+        "type": "null",
+        "position": [
+          -14.7586,
+          -11.2808
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "OUT_MAILER",
+        "type": "null",
+        "position": [
+          -11.5281,
+          -7.67461
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "PRINT_UV",
+        "type": "attribwrangle",
+        "position": [
+          -8.13417,
+          8.54262
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "SIZE_FLAT_BLANK",
+        "type": "attribwrangle",
+        "position": [
+          -8.13417,
+          9.62042
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "STATIC_SCORE_MESH",
+        "type": "python",
+        "position": [
+          -8.13117,
+          10.6603
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "VEX_hinges",
+        "type": "attribwrangle",
+        "position": [
+          -10.1221,
+          5.65579
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "attribcreate1",
+        "type": "attribcreate::2.0",
+        "position": [
+          -6.82874,
+          2.03241
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "attribcreate2",
+        "type": "attribcreate::2.0",
+        "position": [
+          -10.1226,
+          2.07131
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "attribdelete1",
+        "type": "attribdelete",
+        "position": [
+          -14.7621,
+          -10.1781
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "board_normals",
+        "type": "normal",
+        "position": [
+          -11.5281,
+          -3.49411
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "board_with_flutes",
+        "type": "merge",
+        "position": [
+          -8.13232,
+          1.01111
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "edge_paper",
+        "type": "attribwrangle",
+        "position": [
+          -6.82829,
+          4.76259
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "flat_blank_topology",
+        "type": "add",
+        "position": [
+          -8.13117,
+          12.6603
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "follow_fold",
+        "type": "attribwrangle",
+        "position": [
+          -6.82829,
+          3.07031
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "matchsize1",
+        "type": "matchsize",
+        "position": [
+          -15.9281,
+          -6.57191
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "normal1",
+        "type": "normal",
+        "position": [
+          -11.5281,
+          -5.57191
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "null1",
+        "type": "null",
+        "position": [
+          -8.13117,
+          7.40202
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "null2",
+        "type": "null",
+        "position": [
+          -10.1191,
+          4.51519
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "output0",
+        "type": "output",
+        "position": [
+          -9.2781,
+          -7.95461
+        ],
+        "flags": {
+          "display": true,
+          "render": true,
+          "bypass": false
+        }
+      },
+      {
+        "name": "output1",
+        "type": "output",
+        "position": [
+          -12.5086,
+          -11.5608
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "output2",
+        "type": "output",
+        "position": [
+          -5.88417,
+          8.26262
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "output3",
+        "type": "output",
+        "position": [
+          -7.8513,
+          -10.4581
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "panel_names",
+        "type": "name",
+        "position": [
+          -8.13117,
+          11.6603
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "preview_or_flutes",
+        "type": "switch",
+        "position": [
+          -11.5281,
+          -0.43451
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "print_surfaces",
+        "type": "blast",
+        "position": [
+          -10.1191,
+          3.07131
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "qa_faces",
+        "type": "divide",
+        "position": [
+          -11.5281,
+          -2.49411
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      },
+      {
+        "name": "qa_seams",
+        "type": "fuse::2.0",
+        "position": [
+          -11.5281,
+          -1.49411
+        ],
+        "flags": {
+          "display": false,
+          "render": false,
+          "bypass": false
+        }
+      }
+    ],
+    "connections": [
+      {
+        "from": "normal1",
+        "from_output": 0,
+        "to": "APPLY_CLOSED_OFFSET",
+        "to_input": 0
+      },
+      {
+        "from": "OUT_MAILER",
+        "from_output": 0,
+        "to": "CHECK_MAILER",
+        "to_input": 0
+      },
+      {
+        "from": "board_normals",
+        "from_output": 0,
+        "to": "CLASS_NORMALS",
+        "to_input": 0
+      },
+      {
+        "from": "null1",
+        "from_output": 0,
+        "to": "CLOSED_REFERENCE",
+        "to_input": 0
+      },
+      {
+        "from": "null1",
+        "from_output": 0,
+        "to": "CUT_RIBBONS_REST",
+        "to_input": 0
+      },
+      {
+        "from": "attribdelete1",
+        "from_output": 0,
+        "to": "OUT_2USD",
+        "to_input": 0
+      },
+      {
+        "from": "APPLY_CLOSED_OFFSET",
+        "from_output": 0,
+        "to": "OUT_MAILER",
+        "to_input": 0
+      },
+      {
+        "from": "SIZE_FLAT_BLANK",
+        "from_output": 0,
+        "to": "PRINT_UV",
+        "to_input": 0
+      },
+      {
+        "from": "STATIC_SCORE_MESH",
+        "from_output": 0,
+        "to": "SIZE_FLAT_BLANK",
+        "to_input": 0
+      },
+      {
+        "from": "panel_names",
+        "from_output": 0,
+        "to": "STATIC_SCORE_MESH",
+        "to_input": 0
+      },
+      {
+        "from": "null1",
+        "from_output": 0,
+        "to": "VEX_hinges",
+        "to_input": 0
+      },
+      {
+        "from": "follow_fold",
+        "from_output": 0,
+        "to": "attribcreate1",
+        "to_input": 0
+      },
+      {
+        "from": "print_surfaces",
+        "from_output": 0,
+        "to": "attribcreate2",
+        "to_input": 0
+      },
+      {
+        "from": "OUT_MAILER",
+        "from_output": 0,
+        "to": "attribdelete1",
+        "to_input": 0
+      },
+      {
+        "from": "qa_faces",
+        "from_output": 0,
+        "to": "board_normals",
+        "to_input": 0
+      },
+      {
+        "from": "attribcreate2",
+        "from_output": 0,
+        "to": "board_with_flutes",
+        "to_input": 0
+      },
+      {
+        "from": "attribcreate1",
+        "from_output": 0,
+        "to": "board_with_flutes",
+        "to_input": 1
+      },
+      {
+        "from": "CUT_RIBBONS_REST",
+        "from_output": 0,
+        "to": "edge_paper",
+        "to_input": 0
+      },
+      {
+        "from": "edge_paper",
+        "from_output": 0,
+        "to": "follow_fold",
+        "to_input": 0
+      },
+      {
+        "from": "null2",
+        "from_output": 0,
+        "to": "follow_fold",
+        "to_input": 1
+      },
+      {
+        "from": "CLOSED_REFERENCE",
+        "from_output": 0,
+        "to": "matchsize1",
+        "to_input": 0
+      },
+      {
+        "from": "CLASS_NORMALS",
+        "from_output": 0,
+        "to": "normal1",
+        "to_input": 0
+      },
+      {
+        "from": "PRINT_UV",
+        "from_output": 0,
+        "to": "null1",
+        "to_input": 0
+      },
+      {
+        "from": "VEX_hinges",
+        "from_output": 0,
+        "to": "null2",
+        "to_input": 0
+      },
+      {
+        "from": "OUT_MAILER",
+        "from_output": 0,
+        "to": "output0",
+        "to_input": 0
+      },
+      {
+        "from": "OUT_2USD",
+        "from_output": 0,
+        "to": "output1",
+        "to_input": 0
+      },
+      {
+        "from": "PRINT_UV",
+        "from_output": 0,
+        "to": "output2",
+        "to_input": 0
+      },
+      {
+        "from": "CHECK_MAILER",
+        "from_output": 0,
+        "to": "output3",
+        "to_input": 0
+      },
+      {
+        "from": "flat_blank_topology",
+        "from_output": 0,
+        "to": "panel_names",
+        "to_input": 0
+      },
+      {
+        "from": "null2",
+        "from_output": 0,
+        "to": "preview_or_flutes",
+        "to_input": 0
+      },
+      {
+        "from": "board_with_flutes",
+        "from_output": 0,
+        "to": "preview_or_flutes",
+        "to_input": 1
+      },
+      {
+        "from": "null2",
+        "from_output": 0,
+        "to": "print_surfaces",
+        "to_input": 0
+      },
+      {
+        "from": "qa_seams",
+        "from_output": 0,
+        "to": "qa_faces",
+        "to_input": 0
+      },
+      {
+        "from": "preview_or_flutes",
+        "from_output": 0,
+        "to": "qa_seams",
+        "to_input": 0
+      }
+    ]
+  },
+  "outputs": [
+    "OUT_MAILER",
+    "OUT_2USD",
+    "PRINT_UV",
+    "CHECK_MAILER"
+  ]
+}

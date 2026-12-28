@@ -1,0 +1,64 @@
+// Artwork in a square physical canvas with a 1% bleed margin.
+vector lo=getbbox_min(0), hi=getbbox_max(0);
+float span=max(hi.x-lo.x,hi.z-lo.z)/.98;
+vector center=(lo+hi)*.5;
+f@uv_tile_mm=span*1000;
+v@blank_size_mm=(hi-lo)*1000;
+addvertexattrib(0,"uv",set(0.,0.,0.));
+setattribtypeinfo(0,"vertex","uv","texturecoord");
+int nextedge[],visited[];
+resize(nextedge,npoints(0));
+resize(visited,nprimitives(0));
+int cuts[];
+for(int i=0;i<nprimitives(0);i++){
+    int pts[]=primpoints(0,i);
+    int pos=0;
+    foreach(int pt;pts) if(point(0,"skin",pt)>0) pos++;
+    int side=pos==0?0:(pos==len(pts)?1:2);
+    string region=side==0?"outside":(side==1?"inside":"cut_edge");
+    setprimattrib(0,"print_side",i,region);
+    setprimgroup(0,region,i,1);
+    setprimattrib(0,"udim",i,1001+side);
+    if(side==2){
+        append(cuts,i);
+        for(int j=0;j<4;j++){
+            int a=pts[j],b=pts[(j+1)%4];
+            if(point(0,"skin",a)>0 && point(0,"skin",b)>0) nextedge[a]=i+1;
+        }
+    }else{
+        foreach(int j;int pt;pts){
+            vector d=(center-point(0,"P",pt))/span;
+            // Orient exterior artwork upright from +Z on the assembled box.
+            vector uv=set(.5+side-d.x,.5+(side==0?-d.z:d.z),0.);
+            setvertexattrib(0,"uv",i,j,uv);
+        }
+    }
+}
+// Follow the positive-skin rim; break only at tile boundaries or separate slots.
+float u=.01,v=.01,th=(hi.y-lo.y)/span;
+int count=0;
+foreach(int start;cuts){
+    if(visited[start]) continue;
+    int i=start;
+    if(count>0){v+=th+.008;u=.01;}
+    while(i>=0 && !visited[i]){
+        visited[i]=1;
+        int pts[]=primpoints(0,i);
+        int j=0;
+        for(j=0;j<4;j++){
+            if(point(0,"skin",pts[j])>0 && point(0,"skin",pts[(j+1)%4])>0) break;
+        }
+        int a=pts[j],b=pts[(j+1)%4];
+        float du=distance(vector(point(0,"P",a)),vector(point(0,"P",b)))/span;
+        if(u+du>.99){u=.01;v+=th+.008;}
+        for(int k=0;k<4;k++){
+            vector uv=set(2+u+((k==1||k==2)?du:0),v+(k>=2?th:0),0.);
+            setvertexattrib(0,"uv",i,(j+k)%4,uv);
+        }
+        u+=du;
+        count++;
+        i=nextedge[b]-1;
+    }
+}
+i@cut_quads=count;
+f@cut_uv_top=v+th;
